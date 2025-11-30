@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Tamu Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+       
+        <div id="loginSection" class="login-section">
+            <header>
+                <h1>Login Sistem Hotel</h1>
+                <p>Masukkan kredensial untuk melanjutkan.</p>
+            </header>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="username"> Username:</label>
+                    <input type="text" id="username" placeholder="Masukkan username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password"> Password:</label>
+                    <input type="password" id="password" placeholder="Masukkan password" required>
+                </div>
+                <button type="submit" class="btn-submit"> Login</button>
+            </form>
+            <div id="loginOutput" class="message"></div>
+        </div>
+
+       
+        <div id="inputSection" class="input-section" style="display: none;">
+            <header>
+                <h1> Input Tamu Hotel</h1>
+                <p>Masukkan data tamu baru.</p>
+                <button id="logoutBtn" class="btn-logout"> Logout</button>
+            </header>
+            
+            <section class="form-section">
+                <form id="hotelForm">
+                    <div class="form-group">
+                        <label for="nama"> Nama Tamu:</label>
+                        <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="kamar"> Nomor Kamar:</label>
+                        <input type="number" id="kamar" placeholder="Contoh: 101" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="checkin"> Tanggal Check-In:</label>
+                        <input type="date" id="checkin" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="checkout"> Tanggal Check-Out:</label>
+                        <input type="date" id="checkout" required>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit"> Simpan Data</button>
+                </form>
+                <div id="output" class="message"></div>
+                <p style="text-align: center; margin-top: 20px;">
+                    <a href="daftar.html" class="link"> Lihat Daftar Tamu</a>
+                </p>
+            </section>
+        </div>
+    </div>
+    <script src="script-input.js"></script>
+</body>
+</html>
